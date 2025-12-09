@@ -1,0 +1,69 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go build output
+/bin/
+/build/
+/dist/
+/tmp/
+/release/
+
+# Go coverage & profiling
+*.cover
+*.coverprofile
+*.coverage
+*.cov
+*.prof
+*.pprof
+
+# Logs
+*.log
+
+# IDE Files
+# VSCode
+.vscode/
+.history/
+
+# JetBrains / Goland
+.idea/
+*.iml
+
+# Mac / Windows system files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.*
+*.local
+
+# Vendor (optional - only ignore if not using vendor)
+vendor/
+
+# Dependency tools
+go.sum
+gomodcache/
+
+# Docker related
+docker-data/
+docker-volume/
+
+# Node modules (if frontend inside same repo)
+node_modules/
+
+# Swagger output
+swagger/
+docs/
+
+# Mocks
+mock/
+mocks/
+
+# Temporary code
+*.tmp
